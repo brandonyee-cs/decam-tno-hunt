@@ -1,0 +1,11 @@
+{
+  "runtime_s": 687.2,
+  "n_seeds": 390,
+  "n_raw": 0,
+  "n_dedup": 0,
+  "n_known_or_rejected": 0,
+  "n_novel_mpc_compliant": 0,
+  "exported": [],
+  "novel_candidates": [],
+  "rejected_summary": []
+}

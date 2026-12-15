@@ -1,0 +1,32 @@
+{
+  "header": {
+    "name": "B. Yee",
+    "email": "brandonyee.nyc@gmail.com",
+    "comment": "Two-opposition TNO ITF-to-ITF linkage: X05 2025 5 nights plus T09 2026 3 nights, 65 obs, 0.21 arcsec DE440 RMS"
+  },
+  "links": {
+    "link_0": {
+      "trksubs": [
+        [
+          "tnoa016",
+          "20250425",
+          "X05"
+        ],
+        [
+          "3199020",
+          "20260219",
+          "T09"
+        ]
+      ],
+      "orbit": {
+        "arg_pericenter": 336.34949,
+        "eccentricity": 0.0613013,
+        "epoch": 2460797.5386,
+        "inclination": 6.43649,
+        "lon_asc_node": 84.65996,
+        "pericenter_distance": 41.59239055,
+        "pericenter_time": 2425930.082163
+      }
+    }
+  }
+}

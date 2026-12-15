@@ -1,0 +1,26 @@
+{
+  "horizons_parity": {
+    "2014 UZ224": {
+      "obs_code": "W84",
+      "max_diff_arcsec": 1.4009964281639496e-05,
+      "mean_diff_arcsec": 1.237742879087626e-05
+    },
+    "624;": {
+      "obs_code": "F51",
+      "max_diff_arcsec": 0.0010246227457831577,
+      "mean_diff_arcsec": 0.00036057417559510785
+    }
+  },
+  "controls": {
+    "n_injected": 30,
+    "stage_a_tno": 10,
+    "stage_a_trojan": 7,
+    "stage_b_tno": 8,
+    "stage_b_trojan": 6,
+    "n_recovered": 14,
+    "recovery_rate": 0.4666666666666667,
+    "median_rms_arcsec": 0.13846540198837817,
+    "null_stage_a": 1,
+    "null_stage_b_false_links": 0
+  }
+}

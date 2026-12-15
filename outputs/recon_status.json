@@ -1,0 +1,44 @@
+{
+  "nsc_schemas": {
+    "nsc_dr2.exposure": {
+      "ok": false,
+      "error": "RuntimeError('TAP returned XML/HTML error: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\\r\\n<VOTABLE xmlns=\"http://www.ivoa.net/xml/VOTable/v1.2\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" version=\"1.2\">\\r\\n  <RESOURCE type=\"results\">\\r\\n    <INFO name=\"QUERY_STATUS\" value=\"ERROR\">CannotGetJdbcConnectionException: Could not get JDBC Connection; nested exception is org.apache.tomcat.dbcp.dbcp.SQLNestedException: Cannot get a connection, pool ')"
+    },
+    "nsc_dr2.meas": {
+      "ok": false,
+      "error": "RuntimeError('TAP returned XML/HTML error: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\\r\\n<VOTABLE xmlns=\"http://www.ivoa.net/xml/VOTable/v1.2\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" version=\"1.2\">\\r\\n  <RESOURCE type=\"results\">\\r\\n    <INFO name=\"QUERY_STATUS\" value=\"ERROR\">CannotGetJdbcConnectionException: Could not get JDBC Connection; nested exception is org.apache.tomcat.dbcp.dbcp.SQLNestedException: Cannot get a connection, pool ')"
+    },
+    "nsc_dr2.object": {
+      "ok": false,
+      "error": "RuntimeError('TAP returned XML/HTML error: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\\r\\n<VOTABLE xmlns=\"http://www.ivoa.net/xml/VOTable/v1.2\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" version=\"1.2\">\\r\\n  <RESOURCE type=\"results\">\\r\\n    <INFO name=\"QUERY_STATUS\" value=\"ERROR\">CannotGetJdbcConnectionException: Could not get JDBC Connection; nested exception is org.apache.tomcat.dbcp.dbcp.SQLNestedException: Cannot get a connection, pool ')"
+    }
+  },
+  "nsc_join_test": {
+    "ok": false,
+    "error": "RuntimeError('TAP returned XML/HTML error: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\\r\\n<VOTABLE xmlns=\"http://www.ivoa.net/xml/VOTable/v1.2\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" version=\"1.2\">\\r\\n  <RESOURCE type=\"results\">\\r\\n    <INFO name=\"QUERY_STATUS\" value=\"ERROR\">CannotGetJdbcConnectionException: Could not get JDBC Connection; nested exception is org.apache.tomcat.dbcp.dbcp.SQLNestedException: Cannot get a connection, pool ')"
+  },
+  "noirlab_cutout": {
+    "ok": false,
+    "error": "HTTPError('404 Client Error: Not Found for url: https://astroarchive.noirlab.edu/api/advsearch/find/?limit=3')"
+  },
+  "horizons_de440": {
+    "ok": true,
+    "de440_loaded": true
+  },
+  "sbdb": {
+    "ok": true,
+    "count": 9629
+  },
+  "skybot": {
+    "ok": false,
+    "error": "HTTPError('403 Client Error: Forbidden for url: https://vo.imcce.fr/webservices/skybot/skybotconesearch_query.php?-ep=2457070.5&-ra=145.0&-dec=-6.0&-rd=600&-loc=W84&-mime=text')"
+  },
+  "mpchecker": {
+    "ok": true,
+    "len": 4604
+  },
+  "ls_dr10": {
+    "ok": false,
+    "error": "HTTPError('503 Server Error: Service Temporarily Unavailable for url: https://www.legacysurvey.org/viewer/cutout.fits?ra=145.0&dec=-6.0&layer=ls-dr10&pixscale=0.263&size=64&bands=r')"
+  }
+}
